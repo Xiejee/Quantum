@@ -1,1 +1,0 @@
-{"name":"谢骥","stu_number":"20240112","username":"xiejee","email":"xiejee@songhe.com","avatar":"😀","registeredAt":"2027-01-02T00:52:53.511Z"}
