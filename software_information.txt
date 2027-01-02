@@ -1,4 +1,4 @@
-system_version:8.1.0
+system_version:8.0.0
 software_version:20270102
 update_time:"2027年1月2日"
 undate_content:"本次更新"
